@@ -1,0 +1,17 @@
+server:
+  port: "8080"
+  host: "localhost"
+
+database:
+  host: "localhost"
+  port: "3306"
+  username: "root"
+  # 开发环境密码，生产环境请使用环境变量
+  password: "11113636"
+  dbname: "concert_ticket_system"
+  charset: "utf8mb4"
+
+jwt:
+  # 开发环境密钥，生产环境请使用环境变量
+  secret: "dev-secret-key-not-for-production"
+  expire_time: 24

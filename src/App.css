@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* 移除默认的暗色主题，改为通过JavaScript动态控制 */
+  filter: none;
+  /*对不需要反转的元素进行复原，可按照自己需求追加*/
+}
+
+/* 当应用暗色主题时，这些元素需要保持原色 */
+.theme-dark img,
+.theme-dark video,
+.theme-dark .avatar,
+.theme-dark .image,
+.theme-dark .ant-switch .ant-switch-handle::before,
+.theme-dark .ant-switch,
+.theme-dark .ant-switch-handle,
+.theme-dark .thumb .icon,
+.theme-dark .ant-modal-content,
+.theme-dark .ant-modal,
+
+.theme-dark .theme-toggle-btn {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+/* 主题切换按钮样式 */
+.theme-toggle-btn {
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.1) !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+.theme-toggle-btn:active {
+  transform: scale(0.95) !important;
+}
